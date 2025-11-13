@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* small custom */
+body { @apply bg-gray-50 text-gray-800 font-sans; }
+.modal-backdrop { @apply fixed inset-0 bg-black/40 flex items-center justify-center z-40; }
+.card { @apply bg-white rounded shadow-sm; }
